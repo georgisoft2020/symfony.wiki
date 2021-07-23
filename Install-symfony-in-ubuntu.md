@@ -5,10 +5,11 @@ if needed use `sudo apt-get install php-xml`
 
 ## 1. Install Composer
 > `sudo apt install composer`
+
 Global install
-`curl -sS https://getcomposer.org/installer | php`
-`sudo mv composer.phar /usr/local/bin/composer`
-`cp /usr/local/bin/composer ~/.symfony/composer/composer.phar`
+> `curl -sS https://getcomposer.org/installer | php`
+> `sudo mv composer.phar /usr/local/bin/composer`
+> `cp /usr/local/bin/composer ~/.symfony/composer/composer.phar`
 
 
 ## 2. Install Symfony
