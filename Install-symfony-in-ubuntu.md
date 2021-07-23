@@ -8,7 +8,9 @@ if needed use `sudo apt-get install php-xml`
 
 Global install
 > `curl -sS https://getcomposer.org/installer | php`
+
 > `sudo mv composer.phar /usr/local/bin/composer`
+
 > `cp /usr/local/bin/composer ~/.symfony/composer/composer.phar`
 
 
