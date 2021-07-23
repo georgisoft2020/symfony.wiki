@@ -6,5 +6,5 @@ Open terminal
 ## 2. Install Symfony
 `wget https://get.symfony.com/cli/installer -O - | bash`
 
-### install it globally:
+_After that you can install it globally:_
 `sudo mv /home/ubuntu/.symfony/bin/symfony /usr/local/bin/symfony`
